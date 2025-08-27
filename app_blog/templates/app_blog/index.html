@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog</title>
+</head>
+<body>
+    <h1>Entradas del blog</h1>
+    <h1>Raul Zamora Valles</h1>
+    
+    <!-- Lista de publicaciones -->
+    <ul>
+        <!-- Recorre cada publicación en el contexto -->
+        {% for registro in publicaciones %}
+            <li>
+                <!-- Muestra el título y la fecha de creación -->
+                <strong>{{ registro.titulo }}</strong> 
+                ({{ registro.fecha_de_creacion|date:"d/m/Y" }})
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
